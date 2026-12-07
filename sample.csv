@@ -1,0 +1,51 @@
+company_name,domain,vendor,service_category,processed_in,auth_label,hosting_platform,primary_cloud,dora_label,status,source
+Validity,validity.com,Pendo,Analytics and Observability,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.validity.com/legal/subprocessors/
+Validity,validity.com,Salesforce,CRM and Sales,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.validity.com/legal/subprocessors/
+Validity,validity.com,Zapier,DevTools and CI,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.validity.com/legal/subprocessors/
+Vespa.ai,vespa.ai,GitHub,DevTools and CI,Global,High Authority Companies,GitHub Pages,Amazon Web Services,Global Trust Disclosed,listed,https://trust.vespa.ai/subprocessors
+Vev,vev.design,Iubenda,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Google Cloud,EU DORA Critical ICT,listed,https://www.vev.design/subprocessors/
+Vev,vev.design,Sentry,Analytics and Observability,Global,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://www.vev.design/subprocessors/
+Vtiger CRM,vtiger.com,OVHcloud,Cloud Infrastructure,France,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://www.vtiger.com/policy-legal-center/vtiger-sub-processors/
+Weareplanet,weareplanet.com,DWCC,Email and Marketing,Global,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.weareplanet.com/legal/subprocessor-and-service-provider-list
+Withmoxie,withmoxie.com,MongoDB,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://www.withmoxie.com/terms-legal/sub-processors
+WorkOS,workos.com,SendGrid,Email and Marketing,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.workos.com/subprocessors
+WorkOS,workos.com,Twilio,Support and Messaging,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.workos.com/subprocessors
+YourGPT,yourgpt.ai,Cloudflare,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://docs.yourgpt.ai/chatbot/subprocessors
+YourGPT,yourgpt.ai,Google Cloud,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://docs.yourgpt.ai/chatbot/subprocessors
+Zakeke,zakeke.com,Kiplingi Shop Weaver LTD,Cloud Infrastructure,European Union,High Authority Companies,Apache,Cloudflare,EU DORA Critical ICT,listed,https://www.zakeke.com/use-of-sub-processors/
+Zayo.com,zayo.com,Zayo Infrastructure Bulgaria EOOD,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://www.zayo.com/zayo-subprocessors/
+Zayo.com,zayo.com,Microsoft,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://www.zayo.com/zayo-subprocessors/
+Zed,zed.dev,Axiom,Analytics and Observability,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,http://zed.dev/subprocessors
+Zilliz,zilliz.com,Vanta,Legal and Compliance,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://zilliz.com/trust-center/subprocessors-list
+Recooty,recooty.com,Quora,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://resources.recooty.com/subprocessors
+Recooty,recooty.com,UAE Data Protection Law,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://resources.recooty.com/subprocessors
+Silverfort,silverfort.com,Google’s Firebase,Cloud Infrastructure,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.silverfort.com/silverfort-sub-processors-list/
+CommBox,commbox.io,CloudEdge,Cloud Infrastructure,Ireland,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://www.commbox.io/sub-processors/
+SquaredUp Cloud,squaredup.com,Kaseya,Cloud Infrastructure,United Kingdom,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Critical ICT,listed,https://docs.squaredup.com/billing-subscriptions/policies/data-sub-processors
+Addigy,addigy.com,Stripe,Payments and Billing,"San Francisco, California",High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://addigy.com/legal/subprocessors/
+Agpt,agpt.co,PostHog,Analytics and Observability,European Union,High Authority Companies,Netlify,Google Cloud,EU DORA Regulated,listed,https://agpt.co/legal/subprocessors/
+Altis,altis-dxp.com,Amazon Web Services,Cloud Infrastructure,Global,High Authority Companies,Amazon S3,Amazon Web Services,EU DORA Critical ICT,listed,https://www.altis-dxp.com/policies/dpa/subprocessors/
+Arc XP,arcxp.com,Cloud AMQP,Cloud Infrastructure,United States,High Authority Companies,OpenResty,Amazon Web Services,Global Trust Disclosed,listed,https://docs.arcxp.com/en/resources/security/arc-xp-subprocessor-list.html
+Birdie,birdie.care,Zivver Limited,Legal and Compliance,European Union,High Authority Companies,Cloudflare,Amazon Web Services,EU DORA Regulated,listed,https://trust.birdie.care/subprocessors
+Carouselsignage,carouselsignage.com,Carousel Player License Agreement,Cloud Infrastructure,Global,High Authority Companies,Cloudflare,,EU DORA Critical ICT,listed,https://www.carouselsignage.com/legal/list-of-sub-processors
+ClassMarker,classmarker.com,Google,Analytics and Observability,United States,High Authority Companies,Cloudflare,Cloudflare,Global Trust Disclosed,listed,https://www.classmarker.com/online-testing/dataprotection/subprocessors/
+CodeLinaro,codelinaro.org,Atlassian,DevTools and CI,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.codelinaro.org/policies/subprocessors-and-cookies.html
+Coderbyte,coderbyte.com,New Relic,Analytics and Observability,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://coderbyte.com/sub-processors
+Coderbyte,coderbyte.com,SendGrid,Email and Marketing,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://coderbyte.com/sub-processors
+Coderbyte,coderbyte.com,Google,Email and Marketing,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://coderbyte.com/sub-processors
+Coderbyte,coderbyte.com,Twilio,Support and Messaging,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://coderbyte.com/sub-processors
+Conga,conga.com,"PROS, Inc",Cloud Infrastructure,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://conga.com/privacy/subprocessors
+CoreMedia Content Cloud,coremedia.com,Pendo,Analytics and Observability,Germany,High Authority Companies,Apache,Amazon Web Services,EU DORA Regulated,listed,https://www.coremedia.com/trust-center/our-subprocessors
+CoreMedia Content Cloud,coremedia.com,OpenAI,AI and LLM,Germany,High Authority Companies,Apache,Amazon Web Services,EU DORA Regulated,listed,https://www.coremedia.com/trust-center/our-subprocessors
+Crayon,crayon.co,Segment,Analytics and Observability,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.crayon.co/sub-processors
+Crayon,crayon.co,Slack,Support and Messaging,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.crayon.co/sub-processors
+Crayon,crayon.co,Zendesk,Support and Messaging,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.crayon.co/sub-processors
+Crayon,crayon.co,Gong,Meeting and Voice AI,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.crayon.co/sub-processors
+Crosschq,crosschq.com,OpenAI,AI and LLM,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.crosschq.com/legal/subprocessors
+currencyapi.com,currencyapi.com,PostHog,Analytics and Observability,Germany,High Authority Companies,Cloudflare,Cloudflare,EU DORA Regulated,listed,https://currencyapi.com/sub-processors/
+Dataedo,dataedo.com,Getsitecontrol,Email and Marketing,Global,High Authority Companies,Cloudflare,,Global Trust Disclosed,listed,https://dataedo.com/sub-processors
+Deadmanssnitch,deadmanssnitch.com,Amazon Web Services,Cloud Infrastructure,United States,High Authority Companies,Heroku,Amazon Web Services,Global Trust Disclosed,listed,https://deadmanssnitch.com/privacy/sub-processors
+dltHub,dlthub.com,Sentry,Analytics and Observability,United States,High Authority Companies,Netlify,Amazon Web Services,Global Trust Disclosed,listed,https://trust.dlthub.com/subprocessors
+Dr. Datenschutz,dr-datenschutz.de,»Copilot für Microsoft 365«,Cloud Infrastructure,Germany,High Authority Companies,Nginx,,EU DORA Critical ICT,listed,https://www.dr-datenschutz.de/auftragsdatenverarbeitung-weisungs-und-kontrollrechte-im-unterauftragsverhaeltnis/
+Duplicati,duplicati.com,Sparkpost,Email and Marketing,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://duplicati.com/legal/duplicati-sub-processor-list
+"Element451, Inc.",element451.com,SolarWinds,Analytics and Observability,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://trust.element451.com/subprocessors
